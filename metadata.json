@@ -1,0 +1,6 @@
+{
+  "name": "Pinnacle Science Centre",
+  "description": "A fully responsive, highly interactive single-page landing website for Pinnacle Science Centre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
